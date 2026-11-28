@@ -1,5 +1,7 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr"><link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0a3d62">
+<link rel="apple-touch-icon" href="icon.png">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -56,6 +58,14 @@ let type=document.getElementById('type').value;
 let detail=document.getElementById('detail').value;
 let msg="Bonjour PLOMBERIE PRO, je suis "+nom+". Problème : "+type+" - "+detail;
 window.open("https://wa.me/22893766633?text="+encodeURIComponent(msg));
+}
+</script><script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script><script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
 }
 </script>
 </body>
