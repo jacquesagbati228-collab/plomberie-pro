@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PLOMBERIE PRO - Lomé</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f2f4f8;color:#111}
+header{background:#0a3d62;color:#fff;padding:18px;text-align:center}
+header h1{font-size:24px}
+header h1 span{color:#00d2ff}
+.banner{background:linear-gradient(135deg,#0a3d62,#1e90ff);color:#fff;padding:22px;border-radius:16px;margin:14px}
+.banner h2{font-size:22px}
+.btn{display:inline-block;background:#ffcc00;color:#000;padding:12px 18px;border-radius:10px;font-weight:bold;text-decoration:none;margin-top:10px}
+.urgent{background:#ff3b30;color:#fff;text-align:center;padding:12px;margin:0 14px;border-radius:10px;font-weight:bold}
+.urgent a{color:#fff;text-decoration:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px}
+.card{background:#fff;padding:16px;border-radius:14px;text-align:center}
+.card span{font-size:28px}
+.box{background:#fff;margin:0 14px 14px;padding:16px;border-radius:14px}
+input,select,textarea{width:100%;padding:12px;margin:6px 0;border:1px solid #ddd;border-radius:10px}
+button{width:100%;padding:13px;background:#0a3d62;color:#fff;border:none;border-radius:10px;font-weight:bold}
+.callbtn{display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:8px}
+footer{background:#0a3d62;color:#fff;text-align:center;padding:18px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:12px 0;border-top:1px solid #eee}
+nav a{text-decoration:none;color:#333;font-size:12px;text-align:center}
+</style>
+</head>
+<body>
+<header><h1>PLOMBERIE <span>PRO</span></h1><p>Dépannage • Installation • Rénovation | Lomé - Togo</p></header>
+<div class="urgent">🚨 URGENCE ? <a href="tel:+22893766633">+228 93 76 66 33</a> / <a href="tel:+22899529463">99 52 94 63</a></div>
+<div class="banner"><h2>Fuite ? Bouché ? Pas d'eau ?</h2><p>On intervient en moins de 1h à Lomé. Devis gratuit.</p><a class="btn" href="#devis">Demander un Dépannage</a></div>
+<div class="grid">
+<div class="card"><span>💧</span><br><b>Fuites</b><br><small>Robinet, tuyau</small></div>
+<div class="card"><span>🚽</span><br><b>Débouchage</b><br><small>WC, évier</small></div>
+<div class="card"><span>🚿</span><br><b>Installation</b><br><small>Salle de bain, chauffe-eau</small></div>
+<div class="card"><span>🔧</span><br><b>Rénovation</b><br><small>Maison, bureau</small></div>
+</div>
+<div class="box" id="devis"><h3>🛠️ Demande d'Intervention</h3>
+<input id="nom" placeholder="Votre nom">
+<input id="tel" placeholder="Votre WhatsApp">
+<select id="type"><option>Fuite d'eau</option><option>WC / Évier bouché</option><option>Installation chauffe-eau</option><option>Installation salle de bain</option><option>Autre</option></select>
+<textarea id="detail" placeholder="Décrivez le problème : quartier..."></textarea>
+<button onclick="devis()">Envoyer sur WhatsApp</button>
+<a class="callbtn" href="https://wa.me/22893766633">💬 WhatsApp 1 : 93 76 66 33</a>
+<a class="callbtn" style="background:#0a3d62" href="https://wa.me/22899529463">💬 WhatsApp 2 : 99 52 94 63</a>
+</div>
+<div class="box"><h3>💰 Tarifs</h3><p>Diagnostic : <b>5.000 F</b><br>Fuite simple : à partir de <b>10.000 F</b><br>Débouchage : à partir de <b>15.000 F</b><br>Chauffe-eau : à partir de <b>25.000 F</b></p></div>
+<footer><b>PLOMBERIE PRO</b><br>Lomé, Togo<br>📞 +228 93 76 66 33 • +228 99 52 94 63</footer>
+<nav><a href="#">🏠<br>Accueil</a><a href="#devis">🛠️<br>Dépannage</a><a href="tel:+22893766633">📞<br>Appeler</a><a href="https://wa.me/22893766633">💬<br>WhatsApp</a></nav>
+<script>
+function devis(){
+let nom=document.getElementById('nom').value;
+let type=document.getElementById('type').value;
+let detail=document.getElementById('detail').value;
+let msg="Bonjour PLOMBERIE PRO, je suis "+nom+". Problème : "+type+" - "+detail;
+window.open("https://wa.me/22893766633?text="+encodeURIComponent(msg));
+}
+</script>
+</body>
+  </html>
